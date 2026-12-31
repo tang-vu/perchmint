@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>PerchMint</title>
+  <desc>Two amber drop earrings hanging from an ivory card framed by mint leaves on deep plum.</desc>
+  <defs>
+    <linearGradient id="plum" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#62437C"/><stop offset=".58" stop-color="#493066"/><stop offset="1" stop-color="#311D46"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2=".45" y2="1">
+      <stop stop-color="#FFFDF4"/><stop offset="1" stop-color="#FFE9CE"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#FFDB75"/><stop offset=".62" stop-color="#F7AC3B"/><stop offset="1" stop-color="#E77D27"/>
+    </linearGradient>
+    <path id="card" d="M168 320Q168 288 193 264L321 151Q340 135 372 135H652Q684 135 703 151L831 264Q856 288 856 320V813Q856 877 792 877H232Q168 877 168 813Z"/>
+    <path id="gleam" d="M0 -57Q7 -8 47 0Q7 8 0 57Q-7 8 -47 0Q-7 -8 0 -57Z"/>
+    <path id="gem" d="M0 78C-44 130 -113 202 -113 276C-113 343 -64 395 0 395C64 395 113 343 113 276C113 202 44 130 0 78Z"/>
+    <g id="earring">
+      <use xlink:href="#gem" y="18" fill="#DAA967" opacity=".40"/>
+      <use xlink:href="#gem" fill="url(#amber)" stroke="#A44829" stroke-width="14"/>
+      <path d="M0 136C-36 185 -78 233 -78 278C-78 320 -48 357 0 357C-17 303 -17 202 0 136Z" fill="#FFE8A1"/>
+      <path d="M21 184Q112 294 21 354Q44 255 21 184Z" fill="#CF5E26"/>
+      <circle r="55" cy="6" fill="#392348"/>
+      <path d="M0 29V109" stroke="#A44829" stroke-width="24" stroke-linecap="round"/>
+      <circle r="38" cy="9" fill="url(#amber)"/>
+      <circle r="11" cx="-11" cy="-2" fill="#FFF1CE"/>
+      <path d="M0 35V94" stroke="#FFD773" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0Q-123 -8 -117 -143Q-6 -141 0 0Z" fill="#C5EADB" stroke="#493066" stroke-width="11"/>
+      <path d="M-2 3L-78 -98" fill="none" stroke="#337B6D" stroke-width="11" stroke-linecap="round"/>
+      <path d="M-1 0Q-9 -123 98 -146Q127 -25 -1 0Z" fill="#78CAA9" stroke="#493066" stroke-width="11"/>
+      <path d="M-3 4L65 -98" stroke="#28695F" stroke-width="11" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path fill="url(#plum)" d="M0 0H1024V1024H0Z"/>
+  <g transform="rotate(-7 512 512)">
+    <use xlink:href="#card" x="8" y="33" fill="#2C183E" opacity=".56"/>
+    <use xlink:href="#card" y="14" fill="#E8BE8F"/>
+    <use xlink:href="#card" fill="url(#ivory)"/>
+    <rect x="412" y="193" width="200" height="63" rx="31.5" fill="#493066"/>
+    <path d="M268 794H756" stroke="#CA793B" stroke-width="12" stroke-linecap="round"/>
+    <use xlink:href="#earring" x="361" y="339"/>
+    <use xlink:href="#earring" x="663" y="339"/>
+    <use xlink:href="#gleam" x="512" y="495" fill="#B45332"/>
+  </g>
+  <use xlink:href="#leaf" transform="translate(191 881) rotate(-4) scale(1.11)"/>
+  <use xlink:href="#gleam" transform="translate(130 197) scale(.83)" fill="#FFDA90"/>
+  <use xlink:href="#gleam" transform="translate(873 158) scale(1.18)" fill="#C5EADB"/>
+  <use xlink:href="#gleam" transform="translate(902 892) scale(.79)" fill="#FFDA90"/>
+</svg>
